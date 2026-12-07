@@ -4,7 +4,7 @@
 //added new branch in github named NitinFeature
 
 
-//adding this to merge master and branch in local
+//adding this to merge master and branch in local adding random texts
 
 //my changes in local
 
